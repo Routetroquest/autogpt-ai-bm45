@@ -1,4 +1,4 @@
-# 
+# Inteligente AutoGPT plugins. Com UI personalizável e preservação de privacidade — otimizado para máximo desempenho e eficiência.
 
 
 
